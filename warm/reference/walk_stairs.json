@@ -1,0 +1,2187 @@
+{
+  "design": {
+    "arms": {
+      "frozen": [
+        1.0,
+        1.0
+      ],
+      "off": [
+        0.0,
+        0.0
+      ],
+      "local": [
+        1.1297248609577621,
+        0.18574572143658874
+      ],
+      "balanced": [
+        0.458388569152569,
+        0.16336120694228945
+      ]
+    },
+    "total": 3840,
+    "conditions": 960,
+    "fit_seconds": 10831.397132742219
+  },
+  "groups": [
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": null,
+      "arm": "frozen",
+      "n": 192,
+      "clean": 156,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 11,
+      "radar": 19,
+      "body": 26,
+      "finished": 157,
+      "p99": 20.1531,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 1.3656,
+        "abs_error": 4.2166
+      },
+      "50": {
+        "usable": 128,
+        "response": 1.3831,
+        "abs_error": 2.6305
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": null,
+      "arm": "off",
+      "n": 192,
+      "clean": 173,
+      "rescued": 19,
+      "lost": 2,
+      "fall": 2,
+      "radar": 5,
+      "body": 11,
+      "finished": 173,
+      "p99": 20.0379,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 1.6823,
+        "abs_error": 4.5682
+      },
+      "50": {
+        "usable": 128,
+        "response": 1.3677,
+        "abs_error": 2.9505
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": null,
+      "arm": "local",
+      "n": 192,
+      "clean": 164,
+      "rescued": 13,
+      "lost": 5,
+      "fall": 1,
+      "radar": 5,
+      "body": 14,
+      "finished": 164,
+      "p99": 20.0064,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 1.9714,
+        "abs_error": 3.6914
+      },
+      "50": {
+        "usable": 128,
+        "response": 1.8477,
+        "abs_error": 2.5935
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": null,
+      "arm": "balanced",
+      "n": 192,
+      "clean": 166,
+      "rescued": 12,
+      "lost": 2,
+      "fall": 1,
+      "radar": 6,
+      "body": 12,
+      "finished": 166,
+      "p99": 20.0146,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 1.6602,
+        "abs_error": 3.8763
+      },
+      "50": {
+        "usable": 128,
+        "response": 1.9234,
+        "abs_error": 2.6881
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": -5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 33,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 11,
+      "radar": 18,
+      "body": 25,
+      "finished": 34,
+      "p99": 20.507,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 64,
+        "response": -4.6542,
+        "abs_error": 4.2125
+      },
+      "50": {
+        "usable": 64,
+        "response": -6.0982,
+        "abs_error": 2.7582
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": -5,
+      "arm": "off",
+      "n": 64,
+      "clean": 50,
+      "rescued": 19,
+      "lost": 2,
+      "fall": 2,
+      "radar": 4,
+      "body": 10,
+      "finished": 50,
+      "p99": 20.0748,
+      "paired_p99": -0.4909,
+      "27": {
+        "usable": 64,
+        "response": -0.9988,
+        "abs_error": 4.8113
+      },
+      "50": {
+        "usable": 64,
+        "response": -1.5546,
+        "abs_error": 3.528
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": -5,
+      "arm": "local",
+      "n": 64,
+      "clean": 42,
+      "rescued": 13,
+      "lost": 4,
+      "fall": 1,
+      "radar": 4,
+      "body": 13,
+      "finished": 42,
+      "p99": 19.8762,
+      "paired_p99": -0.5037,
+      "27": {
+        "usable": 64,
+        "response": -3.3985,
+        "abs_error": 3.8563
+      },
+      "50": {
+        "usable": 64,
+        "response": -2.5103,
+        "abs_error": 2.973
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": -5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 43,
+      "rescued": 12,
+      "lost": 2,
+      "fall": 1,
+      "radar": 5,
+      "body": 11,
+      "finished": 43,
+      "p99": 20.0493,
+      "paired_p99": -0.4598,
+      "27": {
+        "usable": 64,
+        "response": -3.058,
+        "abs_error": 3.558
+      },
+      "50": {
+        "usable": 64,
+        "response": -2.0479,
+        "abs_error": 3.3836
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": 0,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 59,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 1,
+      "body": 1,
+      "finished": 59,
+      "p99": 20.0498,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": 0,
+      "arm": "off",
+      "n": 64,
+      "clean": 59,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 1,
+      "body": 1,
+      "finished": 59,
+      "p99": 20.0498,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": 0,
+      "arm": "local",
+      "n": 64,
+      "clean": 59,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 1,
+      "body": 1,
+      "finished": 59,
+      "p99": 20.0498,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": 0,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 59,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 1,
+      "body": 1,
+      "finished": 59,
+      "p99": 20.0498,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": 5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 20.0436,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 64,
+        "response": 6.4124,
+        "abs_error": 4.226
+      },
+      "50": {
+        "usable": 64,
+        "response": 6.444,
+        "abs_error": 2.4568
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": 5,
+      "arm": "off",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 20.0254,
+      "paired_p99": -0.0893,
+      "27": {
+        "usable": 64,
+        "response": 4.6262,
+        "abs_error": 4.5396
+      },
+      "50": {
+        "usable": 64,
+        "response": 4.6698,
+        "abs_error": 2.0711
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": 5,
+      "arm": "local",
+      "n": 64,
+      "clean": 63,
+      "rescued": 0,
+      "lost": 1,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 63,
+      "p99": 20.0802,
+      "paired_p99": -0.1137,
+      "27": {
+        "usable": 64,
+        "response": 5.0202,
+        "abs_error": 3.5425
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.5054,
+        "abs_error": 2.2326
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.2,
+      "walls": false,
+      "turn": 5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 19.9912,
+      "paired_p99": 0.0183,
+      "27": {
+        "usable": 64,
+        "response": 4.8292,
+        "abs_error": 3.9608
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.6049,
+        "abs_error": 1.6282
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": null,
+      "arm": "frozen",
+      "n": 192,
+      "clean": 141,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 19,
+      "radar": 21,
+      "body": 39,
+      "finished": 141,
+      "p99": 21.8107,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": -0.1806,
+        "abs_error": 2.8483
+      },
+      "50": {
+        "usable": 128,
+        "response": -0.6096,
+        "abs_error": 2.9997
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": null,
+      "arm": "off",
+      "n": 192,
+      "clean": 169,
+      "rescued": 28,
+      "lost": 0,
+      "fall": 3,
+      "radar": 5,
+      "body": 14,
+      "finished": 169,
+      "p99": 21.7239,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.4616,
+        "abs_error": 2.7468
+      },
+      "50": {
+        "usable": 128,
+        "response": 0.2333,
+        "abs_error": 2.646
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": null,
+      "arm": "local",
+      "n": 192,
+      "clean": 161,
+      "rescued": 21,
+      "lost": 1,
+      "fall": 7,
+      "radar": 9,
+      "body": 21,
+      "finished": 161,
+      "p99": 21.8307,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.1658,
+        "abs_error": 3.1066
+      },
+      "50": {
+        "usable": 128,
+        "response": 0.3795,
+        "abs_error": 2.6189
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": null,
+      "arm": "balanced",
+      "n": 192,
+      "clean": 163,
+      "rescued": 23,
+      "lost": 1,
+      "fall": 6,
+      "radar": 6,
+      "body": 19,
+      "finished": 164,
+      "p99": 21.7395,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.4055,
+        "abs_error": 2.7375
+      },
+      "50": {
+        "usable": 128,
+        "response": 0.822,
+        "abs_error": 2.292
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": -5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 22,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 19,
+      "radar": 20,
+      "body": 34,
+      "finished": 22,
+      "p99": 22.107,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 64,
+        "response": -6.4256,
+        "abs_error": 2.9317
+      },
+      "50": {
+        "usable": 64,
+        "response": -7.1965,
+        "abs_error": 3.39
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": -5,
+      "arm": "off",
+      "n": 64,
+      "clean": 48,
+      "rescued": 26,
+      "lost": 0,
+      "fall": 3,
+      "radar": 4,
+      "body": 10,
+      "finished": 48,
+      "p99": 21.7166,
+      "paired_p99": -0.5053,
+      "27": {
+        "usable": 64,
+        "response": -4.3721,
+        "abs_error": 2.3905
+      },
+      "50": {
+        "usable": 64,
+        "response": -3.3715,
+        "abs_error": 2.646
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": -5,
+      "arm": "local",
+      "n": 64,
+      "clean": 41,
+      "rescued": 20,
+      "lost": 1,
+      "fall": 7,
+      "radar": 8,
+      "body": 17,
+      "finished": 41,
+      "p99": 21.9693,
+      "paired_p99": -0.3807,
+      "27": {
+        "usable": 64,
+        "response": -5.9174,
+        "abs_error": 3.4584
+      },
+      "50": {
+        "usable": 64,
+        "response": -5.0644,
+        "abs_error": 2.4749
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": -5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 42,
+      "rescued": 21,
+      "lost": 1,
+      "fall": 6,
+      "radar": 5,
+      "body": 15,
+      "finished": 43,
+      "p99": 21.6942,
+      "paired_p99": -0.4556,
+      "27": {
+        "usable": 64,
+        "response": -5.241,
+        "abs_error": 2.9211
+      },
+      "50": {
+        "usable": 64,
+        "response": -4.5097,
+        "abs_error": 2.3485
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": 0,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 57,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 1,
+      "body": 4,
+      "finished": 57,
+      "p99": 21.7338,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": 0,
+      "arm": "off",
+      "n": 64,
+      "clean": 57,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 1,
+      "body": 4,
+      "finished": 57,
+      "p99": 21.7338,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": 0,
+      "arm": "local",
+      "n": 64,
+      "clean": 57,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 1,
+      "body": 4,
+      "finished": 57,
+      "p99": 21.7338,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": 0,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 57,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 1,
+      "body": 4,
+      "finished": 57,
+      "p99": 21.7338,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": 5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 62,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 1,
+      "finished": 62,
+      "p99": 21.8281,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 64,
+        "response": 5.134,
+        "abs_error": 2.7515
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.7712,
+        "abs_error": 2.7826
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": 5,
+      "arm": "off",
+      "n": 64,
+      "clean": 64,
+      "rescued": 2,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 21.7085,
+      "paired_p99": 0.0503,
+      "27": {
+        "usable": 64,
+        "response": 3.6941,
+        "abs_error": 3.1413
+      },
+      "50": {
+        "usable": 64,
+        "response": 4.1591,
+        "abs_error": 2.5921
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": 5,
+      "arm": "local",
+      "n": 64,
+      "clean": 63,
+      "rescued": 1,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 63,
+      "p99": 21.7582,
+      "paired_p99": 0.4636,
+      "27": {
+        "usable": 64,
+        "response": 4.6041,
+        "abs_error": 2.897
+      },
+      "50": {
+        "usable": 64,
+        "response": 4.9721,
+        "abs_error": 2.7831
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.3,
+      "walls": false,
+      "turn": 5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 64,
+      "rescued": 2,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 21.8211,
+      "paired_p99": 0.0878,
+      "27": {
+        "usable": 64,
+        "response": 4.4206,
+        "abs_error": 2.4765
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.4149,
+        "abs_error": 2.2418
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": null,
+      "arm": "frozen",
+      "n": 192,
+      "clean": 137,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 17,
+      "radar": 22,
+      "body": 43,
+      "finished": 139,
+      "p99": 24.3048,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.8808,
+        "abs_error": 3.4723
+      },
+      "50": {
+        "usable": 128,
+        "response": 0.3284,
+        "abs_error": 2.3491
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": null,
+      "arm": "off",
+      "n": 192,
+      "clean": 168,
+      "rescued": 32,
+      "lost": 1,
+      "fall": 5,
+      "radar": 5,
+      "body": 17,
+      "finished": 168,
+      "p99": 23.7314,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.7248,
+        "abs_error": 3.5766
+      },
+      "50": {
+        "usable": 128,
+        "response": 0.3212,
+        "abs_error": 2.7695
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": null,
+      "arm": "local",
+      "n": 192,
+      "clean": 152,
+      "rescued": 15,
+      "lost": 0,
+      "fall": 8,
+      "radar": 12,
+      "body": 26,
+      "finished": 154,
+      "p99": 24.0862,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.5552,
+        "abs_error": 3.3169
+      },
+      "50": {
+        "usable": 128,
+        "response": 0.5821,
+        "abs_error": 2.0392
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": null,
+      "arm": "balanced",
+      "n": 192,
+      "clean": 159,
+      "rescued": 23,
+      "lost": 1,
+      "fall": 8,
+      "radar": 9,
+      "body": 23,
+      "finished": 161,
+      "p99": 23.9085,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.9873,
+        "abs_error": 3.2897
+      },
+      "50": {
+        "usable": 128,
+        "response": -0.3651,
+        "abs_error": 2.4802
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": -5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 25,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 13,
+      "radar": 17,
+      "body": 30,
+      "finished": 25,
+      "p99": 24.5389,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 64,
+        "response": -4.2187,
+        "abs_error": 3.4723
+      },
+      "50": {
+        "usable": 64,
+        "response": -6.4965,
+        "abs_error": 2.4422
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": -5,
+      "arm": "off",
+      "n": 64,
+      "clean": 50,
+      "rescued": 25,
+      "lost": 0,
+      "fall": 3,
+      "radar": 4,
+      "body": 10,
+      "finished": 50,
+      "p99": 23.5341,
+      "paired_p99": -0.6405,
+      "27": {
+        "usable": 64,
+        "response": -2.6765,
+        "abs_error": 3.8228
+      },
+      "50": {
+        "usable": 64,
+        "response": -3.2653,
+        "abs_error": 3.0574
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": -5,
+      "arm": "local",
+      "n": 64,
+      "clean": 38,
+      "rescued": 13,
+      "lost": 0,
+      "fall": 5,
+      "radar": 9,
+      "body": 15,
+      "finished": 38,
+      "p99": 23.769,
+      "paired_p99": -0.5578,
+      "27": {
+        "usable": 64,
+        "response": -4.0069,
+        "abs_error": 3.4332
+      },
+      "50": {
+        "usable": 64,
+        "response": -5.4249,
+        "abs_error": 2.2227
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": -5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 44,
+      "rescued": 19,
+      "lost": 0,
+      "fall": 4,
+      "radar": 8,
+      "body": 13,
+      "finished": 45,
+      "p99": 23.6656,
+      "paired_p99": -0.9221,
+      "27": {
+        "usable": 64,
+        "response": -3.5802,
+        "abs_error": 3.4088
+      },
+      "50": {
+        "usable": 64,
+        "response": -4.2942,
+        "abs_error": 2.6606
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": 0,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 56,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 2,
+      "radar": 1,
+      "body": 5,
+      "finished": 56,
+      "p99": 24.0,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": 0,
+      "arm": "off",
+      "n": 64,
+      "clean": 56,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 2,
+      "radar": 1,
+      "body": 5,
+      "finished": 56,
+      "p99": 24.0,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": 0,
+      "arm": "local",
+      "n": 64,
+      "clean": 56,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 2,
+      "radar": 1,
+      "body": 5,
+      "finished": 56,
+      "p99": 24.0,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": 0,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 56,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 2,
+      "radar": 1,
+      "body": 5,
+      "finished": 56,
+      "p99": 24.0,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": 5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 56,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 2,
+      "radar": 4,
+      "body": 8,
+      "finished": 58,
+      "p99": 24.3038,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 64,
+        "response": 3.6356,
+        "abs_error": 3.4752
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.4823,
+        "abs_error": 1.8849
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": 5,
+      "arm": "off",
+      "n": 64,
+      "clean": 62,
+      "rescued": 7,
+      "lost": 1,
+      "fall": 0,
+      "radar": 0,
+      "body": 2,
+      "finished": 62,
+      "p99": 23.7314,
+      "paired_p99": -0.3443,
+      "27": {
+        "usable": 64,
+        "response": 3.5457,
+        "abs_error": 3.3045
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.072,
+        "abs_error": 2.0516
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": 5,
+      "arm": "local",
+      "n": 64,
+      "clean": 58,
+      "rescued": 2,
+      "lost": 0,
+      "fall": 1,
+      "radar": 2,
+      "body": 6,
+      "finished": 60,
+      "p99": 24.5095,
+      "paired_p99": -0.0938,
+      "27": {
+        "usable": 64,
+        "response": 3.9253,
+        "abs_error": 3.0361
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.568,
+        "abs_error": 1.9063
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": false,
+      "turn": 5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 59,
+      "rescued": 4,
+      "lost": 1,
+      "fall": 2,
+      "radar": 0,
+      "body": 5,
+      "finished": 60,
+      "p99": 24.0011,
+      "paired_p99": -0.0528,
+      "27": {
+        "usable": 64,
+        "response": 3.6675,
+        "abs_error": 3.1743
+      },
+      "50": {
+        "usable": 64,
+        "response": 4.7552,
+        "abs_error": 2.2109
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": null,
+      "arm": "frozen",
+      "n": 192,
+      "clean": 192,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 192,
+      "p99": 25.2356,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.2608,
+        "abs_error": 4.1272
+      },
+      "50": {
+        "usable": 128,
+        "response": -1.0185,
+        "abs_error": 2.6126
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": null,
+      "arm": "off",
+      "n": 192,
+      "clean": 192,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 192,
+      "p99": 24.3832,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.8194,
+        "abs_error": 4.5799
+      },
+      "50": {
+        "usable": 128,
+        "response": -0.2544,
+        "abs_error": 2.4512
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": null,
+      "arm": "local",
+      "n": 192,
+      "clean": 192,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 192,
+      "p99": 24.7405,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 0.4383,
+        "abs_error": 4.1139
+      },
+      "50": {
+        "usable": 128,
+        "response": -0.0164,
+        "abs_error": 2.3141
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": null,
+      "arm": "balanced",
+      "n": 192,
+      "clean": 192,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 192,
+      "p99": 24.3892,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 128,
+        "response": 1.1837,
+        "abs_error": 3.6182
+      },
+      "50": {
+        "usable": 128,
+        "response": -0.1751,
+        "abs_error": 2.3335
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": -5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 25.7604,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 64,
+        "response": -3.5798,
+        "abs_error": 4.1272
+      },
+      "50": {
+        "usable": 64,
+        "response": -5.8625,
+        "abs_error": 2.4683
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": -5,
+      "arm": "off",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.4846,
+      "paired_p99": -1.5679,
+      "27": {
+        "usable": 64,
+        "response": -2.504,
+        "abs_error": 4.6734
+      },
+      "50": {
+        "usable": 64,
+        "response": -3.1279,
+        "abs_error": 2.4086
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": -5,
+      "arm": "local",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.9511,
+      "paired_p99": -1.1874,
+      "27": {
+        "usable": 64,
+        "response": -3.5943,
+        "abs_error": 4.5773
+      },
+      "50": {
+        "usable": 64,
+        "response": -6.1731,
+        "abs_error": 2.571
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": -5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.3988,
+      "paired_p99": -1.2533,
+      "27": {
+        "usable": 64,
+        "response": -3.121,
+        "abs_error": 4.142
+      },
+      "50": {
+        "usable": 64,
+        "response": -5.3529,
+        "abs_error": 1.8209
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": 0,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.3982,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": 0,
+      "arm": "off",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.3982,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": 0,
+      "arm": "local",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.3982,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": 0,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.3982,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": 5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 25.4911,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 64,
+        "response": 5.5286,
+        "abs_error": 3.9667
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.6597,
+        "abs_error": 2.6988
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": 5,
+      "arm": "off",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.2438,
+      "paired_p99": -0.4866,
+      "27": {
+        "usable": 64,
+        "response": 5.2462,
+        "abs_error": 3.9969
+      },
+      "50": {
+        "usable": 64,
+        "response": 4.802,
+        "abs_error": 2.9534
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": 5,
+      "arm": "local",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.9547,
+      "paired_p99": -0.3643,
+      "27": {
+        "usable": 64,
+        "response": 5.3109,
+        "abs_error": 3.3061
+      },
+      "50": {
+        "usable": 64,
+        "response": 5.3694,
+        "abs_error": 2.2563
+      }
+    },
+    {
+      "terrain": "down",
+      "speed": 0.4,
+      "walls": true,
+      "turn": 5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 24.3492,
+      "paired_p99": -0.2299,
+      "27": {
+        "usable": 64,
+        "response": 5.6376,
+        "abs_error": 3.1093
+      },
+      "50": {
+        "usable": 64,
+        "response": 4.9929,
+        "abs_error": 2.6714
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": null,
+      "arm": "frozen",
+      "n": 192,
+      "clean": 189,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 189,
+      "p99": 16.6915,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 125,
+        "response": 1.2406,
+        "abs_error": 3.3918
+      },
+      "50": {
+        "usable": 125,
+        "response": -0.0224,
+        "abs_error": 2.6567
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": null,
+      "arm": "off",
+      "n": 192,
+      "clean": 189,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 189,
+      "p99": 16.6915,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 125,
+        "response": 1.2406,
+        "abs_error": 3.3918
+      },
+      "50": {
+        "usable": 125,
+        "response": -0.0224,
+        "abs_error": 2.6567
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": null,
+      "arm": "local",
+      "n": 192,
+      "clean": 189,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 189,
+      "p99": 16.6915,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 125,
+        "response": 1.2406,
+        "abs_error": 3.3918
+      },
+      "50": {
+        "usable": 125,
+        "response": -0.0224,
+        "abs_error": 2.6567
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": null,
+      "arm": "balanced",
+      "n": 192,
+      "clean": 189,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 189,
+      "p99": 16.6915,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 125,
+        "response": 1.2406,
+        "abs_error": 3.3918
+      },
+      "50": {
+        "usable": 125,
+        "response": -0.0224,
+        "abs_error": 2.6567
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": -5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 62,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 62,
+      "p99": 16.8596,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 62,
+        "response": -6.4605,
+        "abs_error": 2.6854
+      },
+      "50": {
+        "usable": 62,
+        "response": -5.0269,
+        "abs_error": 2.3945
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": -5,
+      "arm": "off",
+      "n": 64,
+      "clean": 62,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 62,
+      "p99": 16.8596,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 62,
+        "response": -6.4605,
+        "abs_error": 2.6854
+      },
+      "50": {
+        "usable": 62,
+        "response": -5.0269,
+        "abs_error": 2.3945
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": -5,
+      "arm": "local",
+      "n": 64,
+      "clean": 62,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 62,
+      "p99": 16.8596,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 62,
+        "response": -6.4605,
+        "abs_error": 2.6854
+      },
+      "50": {
+        "usable": 62,
+        "response": -5.0269,
+        "abs_error": 2.3945
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": -5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 62,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 62,
+      "p99": 16.8596,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 62,
+        "response": -6.4605,
+        "abs_error": 2.6854
+      },
+      "50": {
+        "usable": 62,
+        "response": -5.0269,
+        "abs_error": 2.3945
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": 0,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 63,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 63,
+      "p99": 16.6422,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": 0,
+      "arm": "off",
+      "n": 64,
+      "clean": 63,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 63,
+      "p99": 16.6422,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": 0,
+      "arm": "local",
+      "n": 64,
+      "clean": 63,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 63,
+      "p99": 16.6422,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": 0,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 63,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 63,
+      "p99": 16.6422,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      },
+      "50": {
+        "usable": 0,
+        "response": null,
+        "abs_error": null
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": 5,
+      "arm": "frozen",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 16.6535,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 63,
+        "response": 7.6144,
+        "abs_error": 3.4517
+      },
+      "50": {
+        "usable": 63,
+        "response": 7.3704,
+        "abs_error": 2.9792
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": 5,
+      "arm": "off",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 16.6535,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 63,
+        "response": 7.6144,
+        "abs_error": 3.4517
+      },
+      "50": {
+        "usable": 63,
+        "response": 7.3704,
+        "abs_error": 2.9792
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": 5,
+      "arm": "local",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 16.6535,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 63,
+        "response": 7.6144,
+        "abs_error": 3.4517
+      },
+      "50": {
+        "usable": 63,
+        "response": 7.3704,
+        "abs_error": 2.9792
+      }
+    },
+    {
+      "terrain": "up",
+      "speed": 0.3,
+      "walls": true,
+      "turn": 5,
+      "arm": "balanced",
+      "n": 64,
+      "clean": 64,
+      "rescued": 0,
+      "lost": 0,
+      "fall": 0,
+      "radar": 0,
+      "body": 0,
+      "finished": 64,
+      "p99": 16.6535,
+      "paired_p99": 0.0,
+      "27": {
+        "usable": 63,
+        "response": 7.6144,
+        "abs_error": 3.4517
+      },
+      "50": {
+        "usable": 63,
+        "response": 7.3704,
+        "abs_error": 2.9792
+      }
+    }
+  ]
+}

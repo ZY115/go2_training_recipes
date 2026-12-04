@@ -1,0 +1,43 @@
+{
+  "simulation_dt": 0.005,
+  "control_decimation": 4,
+  "integrator": "implicitfast",
+  "solver": "newton",
+  "solver_iterations": 100,
+  "line_search_iterations": 50,
+  "default_angles": [
+    0.1,
+    0.8,
+    -1.5,
+    -0.1,
+    0.8,
+    -1.5,
+    0.1,
+    1.0,
+    -1.5,
+    -0.1,
+    1.0,
+    -1.5
+  ],
+  "policy_joint_names": [
+    "FL_hip_joint",
+    "FL_thigh_joint",
+    "FL_calf_joint",
+    "FR_hip_joint",
+    "FR_thigh_joint",
+    "FR_calf_joint",
+    "RL_hip_joint",
+    "RL_thigh_joint",
+    "RL_calf_joint",
+    "RR_hip_joint",
+    "RR_thigh_joint",
+    "RR_calf_joint"
+  ],
+  "motor": {
+    "use_torque_speed_curve": true,
+    "X1": 13.5,
+    "X2": 30.0,
+    "Y1": 20.2,
+    "Y2": 23.4
+  }
+}

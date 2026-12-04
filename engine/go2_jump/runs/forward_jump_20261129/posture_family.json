@@ -1,0 +1,1253 @@
+{
+ "note": "Take-off postures the alignment (standardizer.py) reaches reliably: trunk level; each pair's feet -0.04..+0.06 (front) and -0.04..+0.07 m (hind) ahead of their hips; hips 0.27-0.315 m over the soles; half-width 0.15-0.185 m (the box of results_sweep_v7_corners.json; its first version reached +0.08 / +0.10 m and 0.265 m, where the alignment failed in 42 % of the runs). Entries 0-3: the control program's ready stance, the posture search's best, two variants; then a Latin hypercube. Training starts from these (stage_ff_v2) so that the best posture can be read off the trained policy afterwards (the user, 2026-12-03 20:10).",
+ "stances": [
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0,
+    "hind_ahead_m": 0.0,
+    "height_m": 0.299,
+    "half_width_m": 0.1663
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0801,
+    0.764,
+    -1.5373,
+    -0.0801,
+    0.764,
+    -1.5373,
+    0.0801,
+    0.764,
+    -1.5373,
+    -0.0801,
+    0.764,
+    -1.5373
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.036,
+    "hind_ahead_m": 0.047,
+    "height_m": 0.278,
+    "half_width_m": 0.176
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1193,
+    0.6874,
+    -1.6299,
+    -0.1193,
+    0.6874,
+    -1.6299,
+    0.1193,
+    0.6454,
+    -1.6199,
+    -0.1193,
+    0.6454,
+    -1.6199
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0,
+    "hind_ahead_m": 0.0,
+    "height_m": 0.28,
+    "half_width_m": 0.1663
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0854,
+    0.8246,
+    -1.6586,
+    -0.0854,
+    0.8246,
+    -1.6586,
+    0.0854,
+    0.8246,
+    -1.6586,
+    -0.0854,
+    0.8246,
+    -1.6586
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.04,
+    "hind_ahead_m": 0.04,
+    "height_m": 0.3,
+    "half_width_m": 0.1663
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0798,
+    0.6229,
+    -1.513,
+    -0.0798,
+    0.6229,
+    -1.513,
+    0.0798,
+    0.6229,
+    -1.513,
+    -0.0798,
+    0.6229,
+    -1.513
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.026,
+    "hind_ahead_m": 0.0457,
+    "height_m": 0.2794,
+    "half_width_m": 0.1819
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1387,
+    0.8884,
+    -1.6108,
+    -0.1387,
+    0.8884,
+    -1.6108,
+    0.1387,
+    0.6394,
+    -1.5952,
+    -0.1387,
+    0.6394,
+    -1.5952
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0281,
+    "hind_ahead_m": 0.016,
+    "height_m": 0.2912,
+    "half_width_m": 0.164
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0745,
+    0.8819,
+    -1.5857,
+    -0.0745,
+    0.8819,
+    -1.5857,
+    0.0745,
+    0.7376,
+    -1.5916,
+    -0.0745,
+    0.7376,
+    -1.5916
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0033,
+    "hind_ahead_m": -0.0091,
+    "height_m": 0.3089,
+    "half_width_m": 0.1802
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1207,
+    0.7216,
+    -1.4318,
+    -0.1207,
+    0.7216,
+    -1.4318,
+    0.1207,
+    0.739,
+    -1.4311,
+    -0.1207,
+    0.739,
+    -1.4311
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0077,
+    "hind_ahead_m": -0.0244,
+    "height_m": 0.2723,
+    "half_width_m": 0.1793
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1331,
+    0.803,
+    -1.6687,
+    -0.1331,
+    0.803,
+    -1.6687,
+    0.1331,
+    0.9115,
+    -1.6627,
+    -0.1331,
+    0.9115,
+    -1.6627
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0219,
+    "hind_ahead_m": 0.0074,
+    "height_m": 0.2957,
+    "half_width_m": 0.15
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0269,
+    0.7187,
+    -1.5934,
+    -0.0269,
+    0.7187,
+    -1.5934,
+    0.0269,
+    0.7698,
+    -1.5981,
+    -0.0269,
+    0.7698,
+    -1.5981
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0028,
+    "hind_ahead_m": 0.0312,
+    "height_m": 0.2923,
+    "half_width_m": 0.1593
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0584,
+    0.7857,
+    -1.5992,
+    -0.0584,
+    0.7857,
+    -1.5992,
+    0.0584,
+    0.6854,
+    -1.5885,
+    -0.0584,
+    0.6854,
+    -1.5885
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0182,
+    "hind_ahead_m": -0.0308,
+    "height_m": 0.2806,
+    "half_width_m": 0.1539
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.042,
+    0.7727,
+    -1.6825,
+    -0.042,
+    0.7727,
+    -1.6825,
+    0.042,
+    0.941,
+    -1.6757,
+    -0.042,
+    0.941,
+    -1.6757
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0534,
+    "hind_ahead_m": 0.0675,
+    "height_m": 0.2868,
+    "half_width_m": 0.1645
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0773,
+    0.6112,
+    -1.5896,
+    -0.0773,
+    0.6112,
+    -1.5896,
+    0.0773,
+    0.5558,
+    -1.5708,
+    -0.0773,
+    0.5558,
+    -1.5708
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0337,
+    "hind_ahead_m": 0.0375,
+    "height_m": 0.3073,
+    "half_width_m": 0.1617
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0635,
+    0.8429,
+    -1.4813,
+    -0.0635,
+    0.8429,
+    -1.4813,
+    0.0635,
+    0.6154,
+    -1.4782,
+    -0.0635,
+    0.6154,
+    -1.4782
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0259,
+    "hind_ahead_m": 0.0132,
+    "height_m": 0.2854,
+    "half_width_m": 0.1817
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1351,
+    0.6969,
+    -1.5746,
+    -0.1351,
+    0.6969,
+    -1.5746,
+    0.1351,
+    0.7416,
+    -1.5801,
+    -0.1351,
+    0.7416,
+    -1.5801
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0089,
+    "hind_ahead_m": 0.0297,
+    "height_m": 0.2974,
+    "half_width_m": 0.1529
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0365,
+    0.8153,
+    -1.5806,
+    -0.0365,
+    0.8153,
+    -1.5806,
+    0.0365,
+    0.6829,
+    -1.5718,
+    -0.0365,
+    0.6829,
+    -1.5718
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0443,
+    "hind_ahead_m": 0.0596,
+    "height_m": 0.2904,
+    "half_width_m": 0.1784
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1222,
+    0.6201,
+    -1.5383,
+    -0.1222,
+    0.6201,
+    -1.5383,
+    0.1222,
+    0.5621,
+    -1.5207,
+    -0.1222,
+    0.5621,
+    -1.5207
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0321,
+    "hind_ahead_m": 0.0251,
+    "height_m": 0.3129,
+    "half_width_m": 0.1573
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0484,
+    0.6224,
+    -1.4551,
+    -0.0484,
+    0.6224,
+    -1.4551,
+    0.0484,
+    0.6462,
+    -1.4595,
+    -0.0484,
+    0.6462,
+    -1.4595
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0529,
+    "hind_ahead_m": 0.0037,
+    "height_m": 0.2716,
+    "half_width_m": 0.1755
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1202,
+    0.6384,
+    -1.6532,
+    -0.1202,
+    0.6384,
+    -1.6532,
+    0.1202,
+    0.8245,
+    -1.6841,
+    -0.1202,
+    0.8245,
+    -1.6841
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.014,
+    "hind_ahead_m": 0.0643,
+    "height_m": 0.2737,
+    "half_width_m": 0.1607
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0676,
+    0.8999,
+    -1.7095,
+    -0.0676,
+    0.8999,
+    -1.7095,
+    0.0676,
+    0.603,
+    -1.6658,
+    -0.0676,
+    0.603,
+    -1.6658
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0509,
+    "hind_ahead_m": -0.0368,
+    "height_m": 0.283,
+    "half_width_m": 0.17
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.097,
+    0.6244,
+    -1.6013,
+    -0.097,
+    0.6244,
+    -1.6013,
+    0.097,
+    0.9273,
+    -1.615,
+    -0.097,
+    0.9273,
+    -1.615
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0083,
+    "hind_ahead_m": 0.0696,
+    "height_m": 0.2937,
+    "half_width_m": 0.1627
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0696,
+    0.7582,
+    -1.5806,
+    -0.0696,
+    0.7582,
+    -1.5806,
+    0.0696,
+    0.532,
+    -1.528,
+    -0.0696,
+    0.532,
+    -1.528
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0329,
+    "hind_ahead_m": -0.0172,
+    "height_m": 0.3028,
+    "half_width_m": 0.1511
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.03,
+    0.8711,
+    -1.5376,
+    -0.03,
+    0.8711,
+    -1.5376,
+    0.03,
+    0.8247,
+    -1.5462,
+    -0.03,
+    0.8247,
+    -1.5462
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.011,
+    "hind_ahead_m": 0.0429,
+    "height_m": 0.2761,
+    "half_width_m": 0.1584
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0589,
+    0.8852,
+    -1.7018,
+    -0.0589,
+    0.8852,
+    -1.7018,
+    0.0589,
+    0.6857,
+    -1.6827,
+    -0.0589,
+    0.6857,
+    -1.6827
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0433,
+    "hind_ahead_m": 0.0118,
+    "height_m": 0.2985,
+    "half_width_m": 0.1838
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1362,
+    0.5936,
+    -1.4704,
+    -0.1362,
+    0.5936,
+    -1.4704,
+    0.1362,
+    0.7027,
+    -1.4897,
+    -0.1362,
+    0.7027,
+    -1.4897
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0045,
+    "hind_ahead_m": 0.0424,
+    "height_m": 0.2744,
+    "half_width_m": 0.1628
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0748,
+    0.8624,
+    -1.7021,
+    -0.0748,
+    0.8624,
+    -1.7021,
+    0.0748,
+    0.6875,
+    -1.6824,
+    -0.0748,
+    0.6875,
+    -1.6824
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0405,
+    "hind_ahead_m": 0.0525,
+    "height_m": 0.2992,
+    "half_width_m": 0.1689
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0885,
+    0.6202,
+    -1.5106,
+    -0.0885,
+    0.6202,
+    -1.5106,
+    0.0885,
+    0.5759,
+    -1.4982,
+    -0.0885,
+    0.5759,
+    -1.4982
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0209,
+    "hind_ahead_m": 0.0607,
+    "height_m": 0.3092,
+    "half_width_m": 0.1558
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0444,
+    0.8069,
+    -1.4902,
+    -0.0444,
+    0.8069,
+    -1.4902,
+    0.0444,
+    0.5312,
+    -1.4541,
+    -0.0444,
+    0.5312,
+    -1.4541
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.017,
+    "hind_ahead_m": 0.0492,
+    "height_m": 0.2892,
+    "half_width_m": 0.1552
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0453,
+    0.8659,
+    -1.6259,
+    -0.0453,
+    0.8659,
+    -1.6259,
+    0.0453,
+    0.6305,
+    -1.6024,
+    -0.0453,
+    0.6305,
+    -1.6024
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0304,
+    "hind_ahead_m": 0.0193,
+    "height_m": 0.2874,
+    "half_width_m": 0.1829
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1381,
+    0.8728,
+    -1.5552,
+    -0.1381,
+    0.8728,
+    -1.5552,
+    0.1381,
+    0.7126,
+    -1.5613,
+    -0.1381,
+    0.7126,
+    -1.5613
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0375,
+    "hind_ahead_m": -0.0223,
+    "height_m": 0.2935,
+    "half_width_m": 0.1712
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0977,
+    0.6451,
+    -1.5445,
+    -0.0977,
+    0.6451,
+    -1.5445,
+    0.0977,
+    0.8458,
+    -1.5545,
+    -0.0977,
+    0.8458,
+    -1.5545
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0144,
+    "hind_ahead_m": 0.0512,
+    "height_m": 0.2791,
+    "half_width_m": 0.1846
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1478,
+    0.7515,
+    -1.6094,
+    -0.1478,
+    0.7515,
+    -1.6094,
+    0.1478,
+    0.6157,
+    -1.5828,
+    -0.1478,
+    0.6157,
+    -1.5828
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0371,
+    "hind_ahead_m": -0.0348,
+    "height_m": 0.311,
+    "half_width_m": 0.1523
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0328,
+    0.851,
+    -1.4761,
+    -0.0328,
+    0.851,
+    -1.4761,
+    0.0328,
+    0.8446,
+    -1.4779,
+    -0.0328,
+    0.8446,
+    -1.4779
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0012,
+    "hind_ahead_m": 0.0334,
+    "height_m": 0.3005,
+    "half_width_m": 0.1737
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1036,
+    0.7526,
+    -1.5072,
+    -0.1036,
+    0.7526,
+    -1.5072,
+    0.1036,
+    0.6361,
+    -1.4949,
+    -0.1036,
+    0.6361,
+    -1.4949
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0175,
+    "hind_ahead_m": 0.0216,
+    "height_m": 0.315,
+    "half_width_m": 0.167
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0783,
+    0.761,
+    -1.4231,
+    -0.0783,
+    0.761,
+    -1.4231,
+    0.0783,
+    0.6394,
+    -1.4214,
+    -0.0783,
+    0.6394,
+    -1.4214
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0559,
+    "hind_ahead_m": -0.0196,
+    "height_m": 0.2704,
+    "half_width_m": 0.1567
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0539,
+    0.6491,
+    -1.7069,
+    -0.0539,
+    0.6491,
+    -1.7069,
+    0.0539,
+    0.935,
+    -1.7373,
+    -0.0539,
+    0.935,
+    -1.7373
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.058,
+    "hind_ahead_m": -0.0147,
+    "height_m": 0.2952,
+    "half_width_m": 0.1544
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0416,
+    0.5814,
+    -1.5548,
+    -0.0416,
+    0.5814,
+    -1.5548,
+    0.0416,
+    0.8392,
+    -1.5895,
+    -0.0416,
+    0.8392,
+    -1.5895
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0075,
+    "hind_ahead_m": -0.004,
+    "height_m": 0.2781,
+    "half_width_m": 0.1663
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0859,
+    0.8563,
+    -1.6695,
+    -0.0859,
+    0.8563,
+    -1.6695,
+    0.0859,
+    0.8442,
+    -1.6699,
+    -0.0859,
+    0.8442,
+    -1.6699
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0116,
+    "hind_ahead_m": -0.0065,
+    "height_m": 0.3107,
+    "half_width_m": 0.1682
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0829,
+    0.6849,
+    -1.4516,
+    -0.0829,
+    0.6849,
+    -1.4516,
+    0.0829,
+    0.7419,
+    -1.4527,
+    -0.0829,
+    0.7419,
+    -1.4527
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0364,
+    "hind_ahead_m": 0.0241,
+    "height_m": 0.306,
+    "half_width_m": 0.1723
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0973,
+    0.6105,
+    -1.4592,
+    -0.0973,
+    0.6105,
+    -1.4592,
+    0.0973,
+    0.6529,
+    -1.4674,
+    -0.0973,
+    0.6529,
+    -1.4674
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0398,
+    "hind_ahead_m": -0.0393,
+    "height_m": 0.3056,
+    "half_width_m": 0.1652
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.075,
+    0.8608,
+    -1.4787,
+    -0.075,
+    0.8608,
+    -1.4787,
+    0.075,
+    0.8595,
+    -1.4791,
+    -0.075,
+    0.8595,
+    -1.4791
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.02,
+    "hind_ahead_m": -0.0101,
+    "height_m": 0.3018,
+    "half_width_m": 0.1716
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0964,
+    0.6812,
+    -1.4998,
+    -0.0964,
+    0.6812,
+    -1.4998,
+    0.0964,
+    0.7791,
+    -1.5031,
+    -0.0964,
+    0.7791,
+    -1.5031
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0349,
+    "hind_ahead_m": -0.0296,
+    "height_m": 0.2763,
+    "half_width_m": 0.1765
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1216,
+    0.6953,
+    -1.6395,
+    -0.1216,
+    0.6953,
+    -1.6395,
+    0.1216,
+    0.9188,
+    -1.6433,
+    -0.1216,
+    0.9188,
+    -1.6433
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0267,
+    "hind_ahead_m": 0.0003,
+    "height_m": 0.2835,
+    "half_width_m": 0.1599
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.0622,
+    0.7263,
+    -1.6454,
+    -0.0622,
+    0.7263,
+    -1.6454,
+    0.0622,
+    0.8209,
+    -1.6533,
+    -0.0622,
+    0.8209,
+    -1.6533
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": -0.0236,
+    "hind_ahead_m": 0.0077,
+    "height_m": 0.313,
+    "half_width_m": 0.1741
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1007,
+    0.7752,
+    -1.4145,
+    -0.1007,
+    0.7752,
+    -1.4145,
+    0.1007,
+    0.6814,
+    -1.42,
+    -0.1007,
+    0.6814,
+    -1.42
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0049,
+    "hind_ahead_m": -0.0015,
+    "height_m": 0.2849,
+    "half_width_m": 0.1776
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1217,
+    0.7773,
+    -1.5968,
+    -0.1217,
+    0.7773,
+    -1.5968,
+    0.1217,
+    0.7987,
+    -1.597,
+    -0.1217,
+    0.7987,
+    -1.597
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0294,
+    "hind_ahead_m": -0.0263,
+    "height_m": 0.3045,
+    "half_width_m": 0.175
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1063,
+    0.6361,
+    -1.4672,
+    -0.1063,
+    0.6361,
+    -1.4672,
+    0.1063,
+    0.8128,
+    -1.4691,
+    -0.1063,
+    0.8128,
+    -1.4691
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0157,
+    "hind_ahead_m": 0.0355,
+    "height_m": 0.3014,
+    "half_width_m": 0.1693
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.089,
+    0.7003,
+    -1.5106,
+    -0.089,
+    0.7003,
+    -1.5106,
+    0.089,
+    0.6315,
+    -1.4994,
+    -0.089,
+    0.6315,
+    -1.4994
+   ]
+  },
+  {
+   "source": "synthetic posture family (tools_real/takeoff_pose; PLAN section 7)",
+   "kind": "起跳姿态族（机身水平，脚位和站高各异）",
+   "posture": {
+    "front_ahead_m": 0.0483,
+    "hind_ahead_m": 0.0568,
+    "height_m": 0.2818,
+    "half_width_m": 0.1807
+   },
+   "pitch_deg": 0.0,
+   "roll_deg": 0.0,
+   "q": [
+    0.1336,
+    0.6249,
+    -1.5812,
+    -0.1336,
+    0.6249,
+    -1.5812,
+    0.1336,
+    0.592,
+    -1.5713,
+    -0.1336,
+    0.592,
+    -1.5713
+   ]
+  }
+ ]
+}

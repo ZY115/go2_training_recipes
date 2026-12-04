@@ -1,0 +1,236 @@
+{
+  "passed": true,
+  "date": "2026-12-02",
+  "sha256": {
+    "drive_1202.py": "322e54da6c4030b46e770ecb7283906d53ccd63f0c31f17ce86b0a815451bcb1"
+  },
+  "bounds": {
+    "factory_jump": "flight within 8 % of the robot, 0.70-0.90 m at the touchdown (the robot: 0.75-0.80 m by the lidar after the landing, about 0.85 m by the tape)",
+    "own_jump": "flight within 12 % of the robot; the travel is listed, not judged (the robot: about 0.45 m by the tape, one number for five jumps; a first version of this gate asked 0.36-0.52 m of every jump and the fifth, which the robot too jumped short, gave 0.32 m)",
+    "judged": "load friction 0.31, the nominal robot of the training; 0.37 is listed",
+    "kernel": "warp functions against numpy below 1e-4 N m on 240000 random inputs"
+  },
+  "kernel_against_numpy_max_Nm": {
+    "transmitted": 8.182575122361868e-06,
+    "limit": 7.037488380490231e-06
+  },
+  "replays": [
+    {
+      "file": "official_jump1.npz",
+      "kind": "factory jump",
+      "mu": 0.31,
+      "robot_flight_ms": 428,
+      "flight_ms": 400,
+      "travel_at_touchdown_m": 0.813,
+      "vz": 1.91,
+      "within": true
+    },
+    {
+      "file": "official_jump1.npz",
+      "kind": "factory jump",
+      "mu": 0.37,
+      "robot_flight_ms": 428,
+      "flight_ms": 412,
+      "travel_at_touchdown_m": 0.804,
+      "vz": 1.97,
+      "within": true
+    },
+    {
+      "file": "official_jump1.npz",
+      "kind": "factory jump, envelope of the guide (for the record)",
+      "mu": 0.31,
+      "robot_flight_ms": 428,
+      "flight_ms": 330,
+      "travel_at_touchdown_m": 0.571
+    },
+    {
+      "file": "official_jump2.npz",
+      "kind": "factory jump",
+      "mu": 0.31,
+      "robot_flight_ms": 419,
+      "flight_ms": 394,
+      "travel_at_touchdown_m": 0.793,
+      "vz": 1.96,
+      "within": true
+    },
+    {
+      "file": "official_jump2.npz",
+      "kind": "factory jump",
+      "mu": 0.37,
+      "robot_flight_ms": 419,
+      "flight_ms": 412,
+      "travel_at_touchdown_m": 0.797,
+      "vz": 2.03,
+      "within": true
+    },
+    {
+      "file": "official_jump2.npz",
+      "kind": "factory jump, envelope of the guide (for the record)",
+      "mu": 0.31,
+      "robot_flight_ms": 419,
+      "flight_ms": 330,
+      "travel_at_touchdown_m": 0.57
+    },
+    {
+      "file": "official_jump3.npz",
+      "kind": "factory jump",
+      "mu": 0.31,
+      "robot_flight_ms": 416,
+      "flight_ms": 402,
+      "travel_at_touchdown_m": 0.812,
+      "vz": 1.97,
+      "within": true
+    },
+    {
+      "file": "official_jump3.npz",
+      "kind": "factory jump",
+      "mu": 0.37,
+      "robot_flight_ms": 416,
+      "flight_ms": 412,
+      "travel_at_touchdown_m": 0.802,
+      "vz": 2.02,
+      "within": true
+    },
+    {
+      "file": "official_jump3.npz",
+      "kind": "factory jump, envelope of the guide (for the record)",
+      "mu": 0.31,
+      "robot_flight_ms": 416,
+      "flight_ms": 332,
+      "travel_at_touchdown_m": 0.565
+    },
+    {
+      "file": "official_jump4.npz",
+      "kind": "factory jump",
+      "mu": 0.31,
+      "robot_flight_ms": 419,
+      "flight_ms": 400,
+      "travel_at_touchdown_m": 0.801,
+      "vz": 2.01,
+      "within": true
+    },
+    {
+      "file": "official_jump4.npz",
+      "kind": "factory jump",
+      "mu": 0.37,
+      "robot_flight_ms": 419,
+      "flight_ms": 410,
+      "travel_at_touchdown_m": 0.792,
+      "vz": 2.08,
+      "within": true
+    },
+    {
+      "file": "official_jump4.npz",
+      "kind": "factory jump, envelope of the guide (for the record)",
+      "mu": 0.31,
+      "robot_flight_ms": 419,
+      "flight_ms": 334,
+      "travel_at_touchdown_m": 0.573
+    },
+    {
+      "file": "flat_jump1.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.31,
+      "robot_flight_ms": 234,
+      "flight_ms": 228,
+      "travel_at_touchdown_m": 0.437,
+      "vz": 1.12,
+      "within": true
+    },
+    {
+      "file": "flat_jump1.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.37,
+      "robot_flight_ms": 234,
+      "flight_ms": 236,
+      "travel_at_touchdown_m": 0.433,
+      "vz": 1.16,
+      "within": true
+    },
+    {
+      "file": "flat_jump2.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.31,
+      "robot_flight_ms": 244,
+      "flight_ms": 226,
+      "travel_at_touchdown_m": 0.446,
+      "vz": 1.13,
+      "within": true
+    },
+    {
+      "file": "flat_jump2.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.37,
+      "robot_flight_ms": 244,
+      "flight_ms": 232,
+      "travel_at_touchdown_m": 0.446,
+      "vz": 1.14,
+      "within": true
+    },
+    {
+      "file": "flat_jump3.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.31,
+      "robot_flight_ms": 234,
+      "flight_ms": 250,
+      "travel_at_touchdown_m": 0.445,
+      "vz": 1.16,
+      "within": true
+    },
+    {
+      "file": "flat_jump3.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.37,
+      "robot_flight_ms": 234,
+      "flight_ms": 258,
+      "travel_at_touchdown_m": 0.433,
+      "vz": 1.22,
+      "within": true
+    },
+    {
+      "file": "flat_jump4.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.31,
+      "robot_flight_ms": 244,
+      "flight_ms": 262,
+      "travel_at_touchdown_m": 0.431,
+      "vz": 1.19,
+      "within": true
+    },
+    {
+      "file": "flat_jump4.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.37,
+      "robot_flight_ms": 244,
+      "flight_ms": 264,
+      "travel_at_touchdown_m": 0.418,
+      "vz": 1.22,
+      "within": true
+    },
+    {
+      "file": "flat_jump5.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.31,
+      "robot_flight_ms": 258,
+      "flight_ms": 264,
+      "travel_at_touchdown_m": 0.322,
+      "vz": 1.24,
+      "within": true
+    },
+    {
+      "file": "flat_jump5.npz",
+      "kind": "go2_walk_jump_flat_7440 on the robot",
+      "mu": 0.37,
+      "robot_flight_ms": 258,
+      "flight_ms": 258,
+      "travel_at_touchdown_m": 0.325,
+      "vz": 1.23,
+      "within": true
+    }
+  ],
+  "not_covered": "the landing (the factory controller works on its own estimates after the touchdown); thighs and hips above 10 rad/s; batteries above 26.5 V in the push; one floor",
+  "source_sha256": {
+    "drive_1202.py": "104c54659302bef15f4346778f6a9d3918c88465158bc94865d3bfc66f771ea1"
+  },
+  "packaging": "Executable AST verified against the source before removing comments."
+}

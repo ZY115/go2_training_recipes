@@ -1,0 +1,126 @@
+{
+ "note": "Ready stances of the robot on 2026-12-03 (return package go2_far7000_real_return_20261203, controller log), the four jumps of go2_walk_jump_far_7000: mean of the last 0.2 s before the second key. Joint order FL FR RL RR, each hip, thigh, calf; pitch positive = nose down.",
+ "stances": [
+  {
+   "source": "real_ready_1203/walk-jump-1796351147203.csv",
+   "kind": "预备站姿（12-03 实机）",
+   "row": 209,
+   "jump": 1,
+   "then": "jump",
+   "pitch_deg": -1.2,
+   "roll_deg": 0.18,
+   "q": [
+    0.0505,
+    0.723,
+    -1.6651,
+    -0.0485,
+    0.7389,
+    -1.6363,
+    0.0644,
+    0.7169,
+    -1.6755,
+    -0.073,
+    0.7209,
+    -1.657
+   ],
+   "foot_N_sensor": [
+    28.7,
+    20.5,
+    40.2,
+    33.7
+   ],
+   "refused_for": []
+  },
+  {
+   "source": "real_ready_1203/walk-jump-1796351147203.csv",
+   "kind": "预备站姿（12-03 实机）",
+   "row": 609,
+   "jump": 2,
+   "then": "jump",
+   "pitch_deg": -7.67,
+   "roll_deg": -0.43,
+   "q": [
+    0.0347,
+    0.7529,
+    -1.6019,
+    -0.0345,
+    0.7685,
+    -1.5786,
+    0.0283,
+    0.574,
+    -1.7616,
+    -0.0214,
+    0.5682,
+    -1.7409
+   ],
+   "foot_N_sensor": [
+    15.6,
+    12.3,
+    45.2,
+    34.0
+   ],
+   "refused_for": []
+  },
+  {
+   "source": "real_ready_1203/walk-jump-1796351147203.csv",
+   "kind": "预备站姿（12-03 实机）",
+   "row": 1643,
+   "jump": 3,
+   "then": "jump",
+   "pitch_deg": -7.0,
+   "roll_deg": 3.44,
+   "q": [
+    0.0644,
+    0.8386,
+    -1.587,
+    -0.0813,
+    0.7057,
+    -1.6178,
+    0.0667,
+    0.5975,
+    -1.7145,
+    -0.1072,
+    0.5539,
+    -1.7467
+   ],
+   "foot_N_sensor": [
+    28.7,
+    7.4,
+    28.7,
+    41.9
+   ],
+   "refused_for": []
+  },
+  {
+   "source": "real_ready_1203/walk-jump-1796351147203.csv",
+   "kind": "预备站姿（12-03 实机）",
+   "row": 2465,
+   "jump": 4,
+   "then": "jump",
+   "pitch_deg": -7.29,
+   "roll_deg": 3.9,
+   "q": [
+    0.0368,
+    0.8064,
+    -1.5858,
+    -0.0727,
+    0.706,
+    -1.6197,
+    0.0481,
+    0.6188,
+    -1.7229,
+    -0.0697,
+    0.5702,
+    -1.7752
+   ],
+   "foot_N_sensor": [
+    23.8,
+    10.7,
+    33.7,
+    43.5
+   ],
+   "refused_for": []
+  }
+ ],
+ "refused": []
+}

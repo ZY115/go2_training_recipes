@@ -1,0 +1,12 @@
+{
+  "note": "physics.py and guide_motor.py are byte-identical copies of the files that passed the guide replay gate in runs/field_guide_hop_20261125 (guide_replay_gate.json, gpu_reference_check.json). The apply_motor kernel in jump_env.py is copied verbatim from gpu_hop_env.py of that run; it is not hash-checked, so repeat the replay gate if it is ever edited.",
+  "sha256": {
+    "physics.py": "6dcc0b890e00fc68fdaad21985bec1228ba1e6c57157e5b15d249ee26ea8eca7",
+    "guide_motor.py": "10c1c12974ae96f5ce432ff1c2f3168d8b879b1f50800a80173f85cd327af1e9"
+  },
+  "source_sha256": {
+    "physics.py": "43605c6698889b6741380d0ac5fab1dd385462fc7c19f32641aca86766719810",
+    "guide_motor.py": "44a51e139d070af3150e22d50834df05761f10a7619992cb65b7485af78a83a8"
+  },
+  "packaging": "Executable AST verified against the source before removing comments."
+}

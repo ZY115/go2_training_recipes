@@ -1,0 +1,292 @@
+{
+  "calibrated": {
+    "duration_s": 7.42,
+    "start_s": 41.68,
+    "end_s": 49.1,
+    "mean_forward_body": 0.3828308563555414,
+    "mean_lateral_body": 0.006973016158720038,
+    "rms_lateral_body": 0.06229776223244245,
+    "yaw_cmd_sum_deg": 4.473615025231532,
+    "yaw_actual_sum_deg": -3.465936854242701,
+    "steps": [
+      {
+        "step": 1,
+        "t": 41.68,
+        "sec": 0.7000000000000001,
+        "yaw_command_deg": 3.979998053605524,
+        "yaw_actual_deg": 4.296961134299538,
+        "lateral_body_contribution_cm": -1.390698168633987,
+        "left_shift_cm": 3.833075281407794
+      },
+      {
+        "step": 2,
+        "t": 42.38,
+        "sec": 0.72,
+        "yaw_command_deg": -7.860371389554079,
+        "yaw_actual_deg": -9.005181674509611,
+        "lateral_body_contribution_cm": -1.758674875818997,
+        "left_shift_cm": 2.2684853388955872
+      },
+      {
+        "step": 3,
+        "t": 43.1,
+        "sec": 0.72,
+        "yaw_command_deg": -7.487211838202209,
+        "yaw_actual_deg": -7.95100763070028,
+        "lateral_body_contribution_cm": -0.8530598339443412,
+        "left_shift_cm": -1.426355646944799
+      },
+      {
+        "step": 4,
+        "t": 43.82,
+        "sec": 0.74,
+        "yaw_command_deg": -8.22380601671403,
+        "yaw_actual_deg": -4.559772140128189,
+        "lateral_body_contribution_cm": -1.6708649509458888,
+        "left_shift_cm": -5.6794343202106745
+      },
+      {
+        "step": 5,
+        "t": 44.56,
+        "sec": 0.76,
+        "yaw_command_deg": -4.833147498249157,
+        "yaw_actual_deg": -3.2287420570135574,
+        "lateral_body_contribution_cm": 0.2734325267860026,
+        "left_shift_cm": -5.666596376136113
+      },
+      {
+        "step": 6,
+        "t": 45.32,
+        "sec": 0.74,
+        "yaw_command_deg": 2.4510728910072466,
+        "yaw_actual_deg": 4.129467191610712,
+        "lateral_body_contribution_cm": 2.9806226950962893,
+        "left_shift_cm": -2.5932275507880576
+      },
+      {
+        "step": 7,
+        "t": 46.06,
+        "sec": 0.72,
+        "yaw_command_deg": 7.426406065342951,
+        "yaw_actual_deg": 6.319680031258207,
+        "lateral_body_contribution_cm": 0.7343917588695786,
+        "left_shift_cm": -2.4102728735622136
+      },
+      {
+        "step": 8,
+        "t": 46.78,
+        "sec": 0.76,
+        "yaw_command_deg": 12.443340337197235,
+        "yaw_actual_deg": 7.847932089196645,
+        "lateral_body_contribution_cm": 2.364438653064931,
+        "left_shift_cm": 2.9704236130889683
+      },
+      {
+        "step": 9,
+        "t": 47.54,
+        "sec": 0.78,
+        "yaw_command_deg": 9.66121800331269,
+        "yaw_actual_deg": 3.8019955446405937,
+        "lateral_body_contribution_cm": 3.905059701393444,
+        "left_shift_cm": 7.979468400002432
+      },
+      {
+        "step": 10,
+        "t": 48.32,
+        "sec": 0.78,
+        "yaw_command_deg": -3.0838835825146336,
+        "yaw_actual_deg": -5.11726934289676,
+        "lateral_body_contribution_cm": 0.5183665294726287,
+        "left_shift_cm": 5.170591980681394
+      }
+    ],
+    "shared": {
+      "rms_cm": 27.712297953637126,
+      "max_abs_cm": 38.597083930838764,
+      "quartile_left_cm": [
+        -22.69,
+        -21.2,
+        -32.58,
+        -31.55,
+        -20.79
+      ]
+    },
+    "individual": {
+      "rms_cm": 7.272625401471856,
+      "max_abs_cm": 11.43821938898568,
+      "quartile_left_cm": [
+        0.43,
+        5.21,
+        -6.17,
+        -9.13,
+        4.85
+      ]
+    },
+    "ideal": {
+      "rms_cm": 6.7369302723364415,
+      "max_abs_cm": 10.449989764999836,
+      "quartile_left_cm": [
+        0.43,
+        6.53,
+        -7.26,
+        -11.92,
+        4.12
+      ]
+    },
+    "heading_only_cm": [
+      0.43,
+      9.89,
+      -0.72,
+      -9.74,
+      -0.54
+    ],
+    "half_second_error_deg": 2.323495401897421,
+    "cap_fraction": 0.0,
+    "last_speed": 0.004347413141345576
+  },
+  "balanced": {
+    "duration_s": 7.08,
+    "start_s": 41.68,
+    "end_s": 48.76,
+    "mean_forward_body": 0.4016386965251116,
+    "mean_lateral_body": 0.0036548682174567036,
+    "rms_lateral_body": 0.0597722653465348,
+    "yaw_cmd_sum_deg": -1.4031118876056303,
+    "yaw_actual_sum_deg": -2.814065326964299,
+    "steps": [
+      {
+        "step": 1,
+        "t": 41.68,
+        "sec": 0.7000000000000001,
+        "yaw_command_deg": 4.107855760502021,
+        "yaw_actual_deg": 3.578704939215351,
+        "lateral_body_contribution_cm": -2.2915771436560246,
+        "left_shift_cm": 2.8421522459566972
+      },
+      {
+        "step": 2,
+        "t": 42.38,
+        "sec": 0.7000000000000001,
+        "yaw_command_deg": -5.9438379023225485,
+        "yaw_actual_deg": -10.74887445411926,
+        "lateral_body_contribution_cm": -1.4011893984255501,
+        "left_shift_cm": 2.0505605334182775
+      },
+      {
+        "step": 3,
+        "t": 43.08,
+        "sec": 0.74,
+        "yaw_command_deg": -6.813198116958498,
+        "yaw_actual_deg": -6.345935760237815,
+        "lateral_body_contribution_cm": 1.5566573500772243,
+        "left_shift_cm": 1.049956378689032
+      },
+      {
+        "step": 4,
+        "t": 43.82,
+        "sec": 0.76,
+        "yaw_command_deg": -6.528184775876993,
+        "yaw_actual_deg": -6.209820599320744,
+        "lateral_body_contribution_cm": -1.733691407159809,
+        "left_shift_cm": -6.93012177190564
+      },
+      {
+        "step": 5,
+        "t": 44.58,
+        "sec": 0.7000000000000001,
+        "yaw_command_deg": -3.2757119109122397,
+        "yaw_actual_deg": 1.8866836007664989,
+        "lateral_body_contribution_cm": 2.769679507515103,
+        "left_shift_cm": -3.1158546419630895
+      },
+      {
+        "step": 6,
+        "t": 45.28,
+        "sec": 0.72,
+        "yaw_command_deg": 1.0870602674598522,
+        "yaw_actual_deg": 1.6866606739436174,
+        "lateral_body_contribution_cm": 0.4064965758847601,
+        "left_shift_cm": -5.416864425721535
+      },
+      {
+        "step": 7,
+        "t": 46.0,
+        "sec": 0.64,
+        "yaw_command_deg": 8.331680278475273,
+        "yaw_actual_deg": 7.879975895563231,
+        "lateral_body_contribution_cm": 1.6440105401192031,
+        "left_shift_cm": -0.9839994173152178
+      },
+      {
+        "step": 8,
+        "t": 46.64,
+        "sec": 0.7000000000000001,
+        "yaw_command_deg": 10.016270733007456,
+        "yaw_actual_deg": 8.389012855002077,
+        "lateral_body_contribution_cm": -1.0592381079515034,
+        "left_shift_cm": 0.45840678392536915
+      },
+      {
+        "step": 9,
+        "t": 47.34,
+        "sec": 0.74,
+        "yaw_command_deg": 6.224313601858417,
+        "yaw_actual_deg": 6.901841293023898,
+        "lateral_body_contribution_cm": 2.419750683093307,
+        "left_shift_cm": 8.491612156169026
+      },
+      {
+        "step": 10,
+        "t": 48.08,
+        "sec": 0.68,
+        "yaw_command_deg": -8.609359822838373,
+        "yaw_actual_deg": -9.832313770801152,
+        "lateral_body_contribution_cm": 0.1604823993927056,
+        "left_shift_cm": 6.082254944141674
+      }
+    ],
+    "shared": {
+      "rms_cm": 33.80151604853046,
+      "max_abs_cm": 44.26787383483603,
+      "quartile_left_cm": [
+        -22.69,
+        -22.87,
+        -41.9,
+        -42.42,
+        -33.35
+      ]
+    },
+    "individual": {
+      "rms_cm": 6.8979357102088485,
+      "max_abs_cm": 11.505262598802712,
+      "quartile_left_cm": [
+        0.43,
+        5.02,
+        -3.71,
+        -9.4,
+        4.9
+      ]
+    },
+    "ideal": {
+      "rms_cm": 6.7369302723364415,
+      "max_abs_cm": 10.449989764999836,
+      "quartile_left_cm": [
+        0.43,
+        6.53,
+        -7.26,
+        -11.92,
+        4.12
+      ]
+    },
+    "heading_only_cm": [
+      0.43,
+      9.29,
+      -2.82,
+      -10.87,
+      2.16
+    ],
+    "half_second_error_deg": 1.683758007496159,
+    "cap_fraction": 0.00847457627118644,
+    "last_speed": 0.006482269397863614
+  }
+}
